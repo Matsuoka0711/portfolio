@@ -1,0 +1,143 @@
+body {
+    width: 100%;
+    position: relative;
+}
+
+.header {
+    width: 100%;
+    height: 100vh;
+    background: #fafafa;
+}
+
+.header nav {
+    height: 5vh;
+    padding: 0 50px;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+}
+
+.header nav ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 40px;
+}
+
+.header nav ul li {
+    list-style: none;
+}
+
+.header nav ul li a {
+    color: #333;
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    position: relative;
+    transition: color 0.3s ease;
+    padding: 5px 0;
+}
+
+.header nav ul li a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #54b9ac;
+    transition: width 0.3s ease;
+}
+
+.header nav ul li a:hover {
+    color: #54b9ac;
+}
+
+.header nav ul li a:hover::after {
+    width: 100%;
+}
+
+.header_contents {
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.header_image_box {
+    width: 50%;
+}
+
+.header_image_box img {
+    width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 10;
+}
+
+.header_text_box {
+    width: 50%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 40px;
+    box-sizing: border-box;
+}
+
+.header_title {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #54b9ac;
+    margin-bottom: 20px;
+    letter-spacing: 0.1em;
+}
+
+.header_subtitle {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 30px;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+}
+
+.header_description {
+    font-size: 1.1rem;
+    color: #666;
+    line-height: 1.8;
+    margin-top: 10px;
+}
+
+/*******************************
+* 波のアニメーション
+*******************************/
+.wave_box {
+    width: 100%;
+    height: 35vh;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+    pointer-events: none;
+    margin-top: auto;
+}
+
+.wave_box .wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.wave_box .wave-path {
+    fill: #54b9ac;
+}
+
+.wave_box .wave-1 .wave-path {
+    fill-opacity: 0.2;
+}
+
+/*******************************
+* 波のアニメーションここまで
+*******************************/
